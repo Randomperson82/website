@@ -11,14 +11,18 @@ body {
   margin: 0;
 }
 
-img {
-  height: 250px;
-  width: auto;
-}
-
 a {
   color: white;
   text-decoration: none;
+}
+
+.header {
+  display: flex;
+  margin: 0 300px 0 300px;
+  padding: 1.5rem 0;
+  justify-content: space-between;
+  font-size: 24px;
+  color: #f9faf8;
 }
 
 /* Section 1 */
@@ -30,15 +34,6 @@ a {
   justify-content: space-around;
   flex: 1;
   color: white;
-}
-
-.header {
-  display: flex;
-  margin: 0 300px 0 300px;
-  padding: 1.5rem 0;
-  justify-content: space-between;
-  font-size: 24px;
-  color: #f9faf8;
 }
 
 .section1_content1_container {

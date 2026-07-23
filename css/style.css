@@ -1,9 +1,7 @@
 /* Elements */
 
 body {
-  font-family: "Roboto", serif;
-  padding: 0;
-  margin: 0;
+  font-family: "Roboto";
   align-content: center;
   justify-content: center;
 }
@@ -28,11 +26,9 @@ a {
 .section1 {
   display: flex;
   flex-flow: column wrap;
-  background-color: #1f2937;
+  background-color: black;
   justify-content: space-around;
   flex: 1;
-  margin: 0;
-  padding: 0;
   color: white;
 }
 
@@ -69,4 +65,91 @@ a {
 .section1_content1 p {
   font-size: 18px;
   color: #e5e7eb;
+}
+
+/* Section 3 */
+
+.section3 {
+  display: flex;
+  flex-flow: column wrap;
+  background-color: #e5d4eb;
+  justify-content: center;
+  align-content: center;
+  padding: 100px 500px;
+}
+
+.section3 h1 {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+}
+
+.section3 p {
+  display: flex;
+  justify-content: flex-end;
+  font-weight: 700;
+}
+
+/* Section 4 */
+
+.section4 {
+  display: flex;
+  padding: 75px;
+  justify-content: space-around;
+  align-content: center;
+}
+
+.section4TextContainer {
+  align-content: center;
+}
+
+.section4ContentContainer {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-content: center;
+  padding: 30px 100px;
+  border-radius: 5px;
+  background-color: grey;
+}
+
+.section4 button {
+  margin: 25px 0;
+  padding: 5px 25px;
+  border: 2px solid #f9faf8;
+  border-radius: 10px;
+  background-color: grey;
+  color: #f9faf8;
+}
+
+.section4 h1 {
+  font-size: 24px;
+  color: #f8faf8;
+  font-weight: 900;
+}
+
+.section4 p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+.section4context {
+  background-color: grey;
+  align-content: center;
+  padding: 30px 100px;
+  border-radius: 10px;
+}
+
+/* footer */
+
+.footer {
+  display: flex;
+  background-color: black;
+  justify-content: center;
+  align-content: center;
+  padding: 25px;
+}
+
+.footer h1 {
+  color: #f8faf8;
+  font-size: 18px;
 }
